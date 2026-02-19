@@ -19,7 +19,7 @@
 🧠 Strong foundation in **Data Structures, Algorithms, and Object-Oriented Programming**  
 💻 Solved **1000+ problems** across competitive programming platforms  
 🌐 Skilled in **Full Stack Web Development and Modern Web Technologies**  
-🚀 Passionate about building scalable applications and writing clean code  
+🚀 Passionate about building scalable applications and improving system architecture  
 
 ---
 
@@ -32,11 +32,7 @@
 
 ## 🧠 Core Computer Science
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp" />
-</p>
-
-<p align="center">
-Data Structures • Algorithms • OOP • Problem Solving
+Data Structures • Algorithms • Object-Oriented Programming • Problem Solving • System Design
 </p>
 
 ## 🎨 Frontend Development
@@ -81,10 +77,6 @@ Data Structures • Algorithms • OOP • Problem Solving
   <img src="https://img.shields.io/badge/GeeksforGeeks-View%20Profile-darkgreen?style=for-the-badge"/>
 </a>
 
-<a href="https://www.linkedin.com/in/abhishek-chaturvedi-1ba8b2287/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
 </p>
 
 ---
@@ -95,10 +87,4 @@ Data Structures • Algorithms • OOP • Problem Solving
 
 ---
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=abhishek-chaturved&label=Profile%20Views&color=blue&style=for-the-badge"/>
-</p>
-
----
-
-<h3 align="center">Focused on mastering Data Structures, Algorithms, and building scalable software.</h3>
+<h3 align="center">Focused on mastering Data Structures, Algorithms, System Design, and building scalable software.</h3>
